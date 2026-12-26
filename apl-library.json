@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_automodapi",
+  "package": "sphinx-automodapi",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_automodapi للغة APL",
+  "description": "مكتبة sphinx_automodapi للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_automodapi.",
+  "entry": "sphinx_automodapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-automodapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_automodapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_automodapi"
+}
